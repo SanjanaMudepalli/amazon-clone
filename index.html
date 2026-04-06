@@ -1,0 +1,1459 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+        .card-para {
+            font-size: 12px;
+        }
+
+        .carousel-para {
+            font-size: 15px;
+
+        }
+
+        .footer-para {
+            font-size: 13px;
+        }
+
+
+        .navbar a {
+            color: white !important;
+        }
+
+        .nav-icon {
+            border: 1px solid transparent;
+        }
+
+        .nav-icon:hover {
+            border: 1px solid white;
+        }
+
+        .navbar-toggler:hover {
+            border: 1px solid none !important;
+        }
+
+        .nav-para {
+            font-size: x-small;
+            font-weight: 600;
+
+        }
+
+        .nav-delivery {
+            font-size: x-small;
+            font-weight: 900;
+        }
+
+        a button {
+            border: 1px solid transparent !important;
+        }
+
+        .s-d {
+            width: 10%;
+        }
+
+        .nav-link {
+            font-size: x-small;
+        }
+    </style>
+</head>
+
+<body class="bg-secondary-subtle">
+    <!-- xs to small-->
+    <nav class="navbar sticky-top d-block d-sm-none" style="background-color:#232f3e;" id="navbar">
+        <div class="container-fluid m-0 p-0 d-flex align-items-center justify-content-between">
+
+            <!-- LEFT SIDE -->
+            <div class="d-flex align-items-center">
+
+                <!-- TOGGLER -->
+                <button class="navbar-toggler me-2 p-1 navbar-dark" type="button" data-bs-toggle="offcanvas"
+                    data-bs-target="#offcanvasNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- BRAND -->
+                <a class="navbar-brand m-0 d-flex align-items-center" href="#">
+                    <img src="https://www.pngall.com/wp-content/uploads/15/Amazon-Logo-White-Transparent.png"
+                        height="30px">
+                    <span class="ms-1" style="font-size:small;">.in</span>
+                </a>
+
+            </div>
+
+            <!-- RIGHT SIDE -->
+            <div class="d-flex align-items-center text-white">
+
+                <span class="me-2">Sign in &gt;</span>
+                <i class="fa-solid fa-user me-3"></i>
+                <i class="fa-solid fa-cart-shopping"></i>
+
+            </div>
+
+        </div>
+        <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar">
+
+            <!-- HEADER -->
+            <div class="offcanvas-header border-bottom">
+                <h5 class="offcanvas-title fw-bold">Amazon Home</h5>
+                <i class="fa-solid fa-house"></i>
+            </div>
+
+            <!-- BODY -->
+            <div class="offcanvas-body p-0">
+
+                <!-- TRENDING -->
+                <div class="p-3 border-bottom">
+                    <h6 class="fw-bold">Trending</h6>
+                    <p class="mb-3">Bestsellers</p>
+                    <p class="mb-3">New Releases</p>
+                    <p class="mb-0">Movers and Shakers</p>
+                </div>
+
+                <!-- TOP CATEGORIES -->
+                <div class="p-3 border-bottom">
+                    <h6 class="fw-bold">Top Categories for You</h6>
+                    <p class="mb-3">Mobiles</p>
+                    <p class="mb-3">Computers</p>
+                    <p class="mb-3">Books</p>
+                    <p class="mb-0">Amazon Fashion</p>
+                </div>
+
+                <!-- MORE OPTIONS -->
+                <div class="p-3 border-bottom">
+                    <h6 class="fw-bold">Programs & Features</h6>
+                    <p class="mb-3">Today's Deals</p>
+                    <p class="mb-3">Customer Service</p>
+                    <p class="mb-3">Prime</p>
+                    <p class="mb-0">Amazon Pay</p>
+                </div>
+
+                <!-- HELP -->
+                <div class="p-3">
+                    <h6 class="fw-bold">Help & Settings</h6>
+                    <p class="mb-3">Your Account</p>
+                    <p class="mb-3">Sign In</p>
+                    <p class="mb-0">Help</p>
+                </div>
+
+            </div>
+        </div>
+
+
+
+        <div class="d-flex m-0 me-2 rounded-0 input-group w-100 justify-content-center  w-100" style="margin-left:5%;">
+            <!-- Search Input -->
+            <input type="text" class="form-control flex-grow-1 " placeholder="Search Amazon" style="max-width:90%;">
+
+            <!-- Search Button -->
+            <button style="background-color:#febd69; border:none; padding:8px 12px; border-radius:0 10px 10px 0;">
+                <i class="fa-solid fa-magnifying-glass" style="color:black;"></i>
+            </button>
+
+        </div>
+        <div class=" d-flex ms-0 justify-content-evenly w-100">
+
+            <h7 class="text-white  d-flex flex-column me-5 pt-2" style="font-size: x-small; font-weight: 800;">
+                Shop BY<br>Category
+            </h7>
+
+            <h3 class="text-white me-5 mt-3" style="font-size: small;font-weight: 600;">
+                deals
+            </h3>
+            <h3 class="text-white me-5 mt-3" style="font-size: small; font-weight: 600;">
+                sell
+            </h3>
+        </div>
+        <div class="w-100 p-2" style="background-color: #6c737d;">
+            <p class="text-white m-0 p-0 mt-1"><i class="fa-solid fa-location-dot"
+                    style="color: rgb(239, 237, 245);"></i> Delivering to Hyderabad 500001-update location.</p>
+        </div>
+    </nav>
+    <!-- small to large-->
+    <nav class="navbar sticky-top navbar-expand-md  navbar-dark bg-dark p-0 m-0 d-none d-sm-block ms-0" id="navbar">
+        <div class="container-fluid m-0 ms-0 p-1 d-flex">
+
+
+            <a class="navbar-brand nav-icon m-2 p-01" href="#">
+
+                <img class="" src="https://www.pngall.com/wp-content/uploads/15/Amazon-Logo-White-Transparent.png"
+                    height="30px" class="pt-1"><span style="font-size:small;">.in</span>
+            </a>
+            <a class="navbar-brand nav-icon m-2 p-1 d-none d-md-block  " href="#">
+                <p class="nav-para m-0 text-secondary">Delivering to Hyderabad 500003</p>
+                <p class="nav-delivery m-0"><span><i class="fa-solid fa-location-dot"
+                            style="color: rgb(248, 248, 248);"></i></span>Update Location</p>
+            </a>
+            <!-- Dropdown -->
+            <div class="input-group">
+                <select class="form-select s-d" style="max-width:70px;">
+                    <option selected>All</option>
+                    <option>Electronics</option>
+                    <option>Books</option>
+                    <option>Clothing</option>
+                </select>
+
+                <!-- Search Input -->
+                <input type="text" class="form-control flex-grow-1" placeholder="Search Amazon" style="max-width:65%;">
+
+                <!-- Search Button -->
+                <button style="background-color:#febd69; border:none; padding:8px 12px; border-radius:0 10px 10px 0;">
+                    <i class="fa-solid fa-magnifying-glass" style="color:black;"></i>
+                </button>
+                <div class="dropdown">
+                    <button class="btn btn-dark dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        <img src="https://flagcdn.com/w20/in.png" width="18" class="me-1"> EN
+                    </button>
+
+                    <ul class="dropdown-menu p-0 ms-0">
+
+                        <li class="form-check ms-3">
+                            <input class="form-check-input" type="radio" name="lang" id="en" value="English" checked>
+                            <label class="form-check-label" for="en">English</label>
+                        </li>
+
+                        <li class="form-check ">
+                            <input class="form-check-input" type="radio" name="lang" id="hi" value="Hindi">
+                            <label class="form-check-label" for="hi">हिन्दी (Hindi)</label>
+                        </li>
+
+                        <li class="form-check ">
+                            <input class="form-check-input" type="radio" name="lang" id="te" value="Telugu">
+                            <label class="form-check-label" for="te">తెలుగు (Telugu)</label>
+                        </li>
+
+                        <li class="form-check ">
+                            <input class="form-check-input" type="radio" name="lang" id="ta" value="Tamil">
+                            <label class="form-check-label" for="ta">தமிழ் (Tamil)</label>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+                <div class="dropdown ms-3">
+                    <p style="color: aliceblue; padding: 0; margin: 0;margin-left:0px;" style="font-size: small;">
+                        hello,sign in
+                    </p>
+                    <p class="dropdown-toggle text-white m-0 p-0" type="button" data-bs-toggle="dropdown"
+                        aria-expanded="false" style="font-size: small;">
+                        Dropdown
+                    </p>
+
+                    <ul class="dropdown-menu text-white">
+                        <li><button class="dropdown-item" type="button">Action</button></li>
+                        <li><button class="dropdown-item" type="button">Another action</button></li>
+                        <li><button class="dropdown-item" type="button">Something else here</button></li>
+                    </ul>
+                </div>
+                <div class="ms-3">
+                    <p class="text-white m-0" style="font-size: small;">
+                        return
+                    </p>
+                    <p class="text-white m-0 " style="font-size: small;">
+                        & order
+                    </p>
+                </div>
+                <div class="ms-3">
+                    <i class="fa-solid fa-cart-shopping fa-2x mt-1 p-0"
+                        style="color: rgb(236, 186, 5); background: transparent;"></i>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+    <nav class="navbar  navbar-dark w-100 d-none d-sm-block" style="background-color:#232f3e;" id="navbar">
+        <div class="container-fluid w-100 p-0 m-0  d-flex justify-content-between">
+
+            <!-- LEFT SIDE GROUP -->
+            <div class="d-flex justify-content-evenly">
+
+                <!-- Toggler -->
+                <button class="navbar-toggler me-2" type="button" data-bs-toggle="offcanvas"
+                    data-bs-target="#offcanvasDarkNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Brand -->
+                <a class="navbar-brand ms-2 mb-0" href="#">
+                    All
+                </a>
+
+                <ul class="navbar-nav d-flex flex-row justify-content-between ">
+                    <li class="nav-item text-white ps-3 ms-3">
+                        <a class="nav-link" href="#">Fresh</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white ps-3 ms-2" href="#">Mx Player</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white ps-3  ms-2" href="#">Bestsellers</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white ps-3 ms-2 " href="#">sell</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white  ps-3 ms-2" href="#">Mobles</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white ps-3 ms-2" href="#">Todays deals</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white ps-3 ms-2" href="#">customers service</a>
+                    </li>
+                    <li class="nav-item d-none d-lg-block">
+                        <a class="nav-link text-white ps-3 ms-2" href="#">Help disk</a>
+                    </li>
+                    <li class="nav-item d-none d-lg-block">
+                        <a class="nav-link text-white ps-3 ms-2" href="#">offers</a>
+                    </li>
+                    <li class="nav-item d-none d-lg-block">
+                        <a class="nav-link text-white ps-3 ms-2" href="#">brands</a>
+                    </li>
+                    <li class="nav-item d-none d-lg-block d-xl-bloc">
+                        <a class="nav-link text-white ps-3 ms-2" href="#">summer sales</a>
+                    </li>
+                    <li class="nav-item d-none d-lg-block d-xl-bloc">
+                        <a class="nav-link text-white ps-3 ms-2" href="#">Bestsellers</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasDarkNavbar">
+
+                <!-- HEADER -->
+                <div class="offcanvas-header border-bottom">
+                    <h5 class="offcanvas-title fw-bold">Amazon Home</h5>
+                    <i class="fa-solid fa-house"></i>
+                </div>
+
+                <!-- BODY -->
+                <div class="offcanvas-body p-0">
+
+                    <!-- TRENDING -->
+                    <div class="p-3 border-bottom">
+                        <h6 class="fw-bold">Trending</h6>
+                        <p class="mb-3">Bestsellers</p>
+                        <p class="mb-3">New Releases</p>
+                        <p class="mb-0">Movers and Shakers</p>
+                    </div>
+
+                    <!-- TOP CATEGORIES -->
+                    <div class="p-3 border-bottom">
+                        <h6 class="fw-bold">Top Categories for You</h6>
+                        <p class="mb-3">Mobiles</p>
+                        <p class="mb-3">Computers</p>
+                        <p class="mb-3">Books</p>
+                        <p class="mb-0">Amazon Fashion</p>
+                    </div>
+
+                    <!-- MORE OPTIONS -->
+                    <div class="p-3 border-bottom">
+                        <h6 class="fw-bold">Programs & Features</h6>
+                        <p class="mb-3">Today's Deals</p>
+                        <p class="mb-3">Customer Service</p>
+                        <p class="mb-3">Prime</p>
+                        <p class="mb-0">Amazon Pay</p>
+                    </div>
+
+                    <!-- HELP -->
+                    <div class="p-3">
+                        <h6 class="fw-bold">Help & Settings</h6>
+                        <p class="mb-3">Your Account</p>
+                        <p class="mb-3">Sign In</p>
+                        <p class="mb-0">Help</p>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </nav>
+
+
+
+    <div class="m-4">
+        <div class="row">
+            <div class="col-12 col-sm-6 col-lg-3 mt-3">
+                <div class="card border-0 rounded-0 p-3 h-100">
+                    <h2 class="fs-5 fw-bold m-2">Appliances for your home | Up to 55% off</h2>
+                    <div class="d-flex">
+                        <div class="m-2">
+                            <img src="https://images-eu.ssl-images-amazon.com/images/G/31/IMG15/Irfan/GATEWAY/MSO/Appliances-QC-PC-186x116--B08RDL6H79._SY116_CB667322346_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:130px; object-fit:cover;">
+                            <p class="card-para fw-semibold">Air conditioners</p>
+                        </div>
+                        <div class="m-2">
+                            <img src="https://images-eu.ssl-images-amazon.com/images/G/31/IMG15/Irfan/GATEWAY/MSO/Appliances-QC-PC-186x116--B08345R1ZW._SY116_CB667322346_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:130px; object-fit:cover;">
+                            <p class="card-para fw-semibold">Refrigerators</p>
+                        </div>
+                    </div>
+                    <div class="d-flex">
+                        <div class="m-2">
+                            <img src="https://images-eu.ssl-images-amazon.com/images/G/31/IMG15/Irfan/GATEWAY/MSO/Appliances-QC-PC-186x116--B07G5J5FYP._SY116_CB667322346_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:130px; object-fit:cover;">
+                            <p class="card-para fw-semibold">Microwaves</p>
+                        </div>
+                        <div class="m-2">
+                            <img src="https://images-eu.ssl-images-amazon.com/images/G/31/IMG15/Irfan/GATEWAY/MSO/186x116---wm._SY116_CB667322346_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:130px; object-fit:cover;">
+                            <p class="card-para fw-semibold">Washing machines</p>
+                        </div>
+
+                    </div>
+                    <a href="" class="card-para m-2 text-decoration-none mt-auto fw-semibold">See more</a>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3 mt-3">
+                <div class="card border-0 rounded-0 p-3 h-100">
+                    <h2 class="fs-5 fw-bold m-2">Revamp your home in style</h2>
+                    <div class="d-flex">
+                        <a href="" class="m-2 text-decoration-none text-dark">
+                            <div>
+                                <img src="https://images-eu.ssl-images-amazon.com/images/G/31/IMG20/Home/2024/Gateway/BTFGW/PCQC/New/1x/final/186x116_Home_furnishings_2._SY116_CB555624324_.jpg"
+                                    class="card-img-top rounded-0" alt="..." style="height:140px; object-fit:cover;">
+                                <p class="card-para fw-semibold">Air conditioners</p>
+                            </div>
+                        </a>
+                        <div class="m-2">
+                            <img src="https://images-eu.ssl-images-amazon.com/images/G/31/IMG20/Home/2024/Gateway/BTFGW/PCQC/New/1x/final/186x116_Home_decor_1._SY116_CB555624324_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:140px; object-fit:cover;">
+                            <p class="card-para fw-semibold">Refrigerators</p>
+                        </div>
+                    </div>
+                    <div class="d-flex">
+                        <div class="m-2">
+                            <img src="https://images-eu.ssl-images-amazon.com/images/G/31/IMG20/Home/2024/Gateway/BTFGW/PCQC/New/1x/final/186x116_Home_storage_1._SY116_CB555624324_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:140px; object-fit:cover;">
+                            <p class="card-para fw-semibold">Microwaves</p>
+                        </div>
+                        <div class="m-2">
+                            <img src="https://images-eu.ssl-images-amazon.com/images/G/31/IMG20/Home/2024/Gateway/BTFGW/PCQC/New/1x/final/186x116_Home_lighting_2._SY116_CB555624324_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:140px; object-fit:cover;">
+                            <p class="card-para fw-semibold">Washing machines</p>
+                        </div>
+                    </div>
+                    <a href="" class="card-para m-2 text-decoration-none mt-auto fw-semibold">Explore all</a>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3 mt-3">
+                <div class="card rounded-0 border-0 p-3 h-100">
+                    <h2 class="fs-5 fw-bold m-2">Bulk order discounts + Up to 18% GST savings</h2>
+                    <div class="d-flex">
+                        <div class="m-2">
+                            <img src="https://images-eu.ssl-images-amazon.com/images/G/31/AmazonBusiness/img25/nov/bau/ain/gw/Laptops_186_116_10._SY116_CB777673831_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:116px; object-fit:cover;">
+                            <p class="card-para fw-semibold">Up to 45% off | Laptops</p>
+                        </div>
+                        <div class="m-2">
+                            <img src="https://images-eu.ssl-images-amazon.com/images/G/31/AmazonBusiness/img25/nov/bau/ain/gw/KitchenAppliances_186_116_10._SY116_CB777673831_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:116px; object-fit:cover;">
+                            <p class="card-para fw-semibold">Up to 60% off | Kitchen appliances</p>
+                        </div>
+                    </div>
+                    <div class="d-flex w-100">
+                        <div class="m-2">
+                            <img src="https://images-eu.ssl-images-amazon.com/images/G/31/AmazonBusiness/img25/nov/bau/ain/gw/OfficeChairs_186_116_10._SY116_CB777673831_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:116px; object-fit:cover;">
+                            <p class="card-para fw-semibold">Min. 50% off | Office furniture</p>
+                        </div>
+                        <div class="m-2">
+                            <img src="https://images-eu.ssl-images-amazon.com/images/G/31/AmazonBusiness/img25/dec/bau/ain/gw/ABdelivery_186_116._SY116_CB776314701_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:116px; object-fit:cover;">
+                            <p class="card-para fw-semibold">Register using GST, Udayam, FSSAI or BPAN</p>
+                        </div>
+                    </div>
+                    <a href="" class="card-para m-2 text-decoration-none mt-auto fw-semibold">Create a free account</a>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3 mt-3">
+                <div class="card rounded-0 border-0 p-3 h-100">
+                    <h2 class="fs-5 fw-bold m-2">Starting ₹49 | Deals on home essentials</h2>
+                    <div class="d-flex">
+                        <div class="m-2">
+                            <img src="https://images-eu.ssl-images-amazon.com/images/G/31/IMG15/Irfan/GATEWAY/MSO/Appliances-QC-PC-186x116--B08RDL6H79._SY116_CB667322346_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:135px; object-fit:cover;">
+                            <p class="card-para fw-semibold">Cleaning supplies</p>
+                        </div>
+                        <div class="m-2">
+                            <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img18/HomeImprovement/harsmisc/2025/March/Shower_heads_low_res_V1._SY116_CB549138744_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:135px; object-fit:cover;">
+                            <p class="card-para fw-semibold">Bathroom accessories</p>
+                        </div>
+                    </div>
+                    <div class="d-flex">
+                        <div class="m-2">
+                            <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img18/HomeImprovement/harsmisc/2025/March/Tools_low_res_V1._SY116_CB549138744_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:135px; object-fit:cover;">
+                            <p class="card-para fw-semibold">Home tools</p>
+                        </div>
+                        <div class="m-2">
+                            <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img18/HomeImprovement/harsmisc/2025/March/Wallpapers_low_res_V1._SY116_CB549138744_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:135px; object-fit:cover;">
+                            <p class="card-para fw-semibold">Wallpapers</p>
+                        </div>
+                    </div>
+                    <a href="" class="card-para m-2 text-decoration-none mt-auto fw-semibold">Explore all</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="m-4">
+        <div class="row">
+            <div class="col-12 col-sm-6 col-lg-3 mt-3">
+                <div class="card rounded-0 border-0 p-3 h-100">
+                    <h2 class="fs-5 fw-bold m-2">Customers’ Most-Loved Fashion for you</h2>
+                    <div class="d-flex justify-content-around">
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/61UE51azLWL._AC_SY145_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px; object-fit:cover;">
+                        </div>
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/81wMr6C9oNL._AC_SY145_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:100px; object-fit:cover;">
+
+                        </div>
+                    </div>
+                    <div class="d-flex justify-content-around">
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/61irmRn+6LL._AC_SY145_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px; object-fit:cover;">
+                        </div>
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/71Zmqrerm3L._AC_SY145_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:100px; object-fit:cover;">
+                        </div>
+
+                    </div>
+                    <a href="" class="card-para m-2 text-decoration-none mt-auto fw-semibold">Explore more</a>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3 mt-3">
+                <div class="card rounded-0 border-0 p-3 h-100">
+                    <h2 class="fs-5 fw-bold m-2">Best Sellers in Beauty</h2>
+                    <div class="d-flex justify-content-around">
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/718F+0RgtfL._AC_SY170_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px; object-fit:cover;">
+                        </div>
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/51AvlsTFuTL._AC_SY170_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:100px; object-fit:cover;">
+
+                        </div>
+                    </div>
+                    <div class="d-flex justify-content-around">
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/61Ti2uv6V3L._AC_SY170_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px; object-fit:cover;">
+                        </div>
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/51liYV8g2DL._AC_SY170_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:100px; object-fit:cover;">
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3 mt-3">
+                <div class="card rounded-0 border-0 p-3  h-100">
+                    <h2 class="fs-5 fw-bold m-2">Best Sellers in Home & Kitchen</h2>
+                    <div class="d-flex justify-content-around">
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/61fn1xtHO4L._AC_SY170_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px; object-fit:cover;">
+                        </div>
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/71775fRr+gL._AC_SY170_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:100px; object-fit:cover;">
+
+                        </div>
+                    </div>
+                    <div class="d-flex justify-content-around">
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/61zItJu4XIL._AC_SY170_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px; object-fit:cover;">
+                        </div>
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/71rH4vEE4nL._AC_SY170_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:100px; object-fit:cover;">
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3 mt-3">
+                <div class="card rounded-0 border-0 p-3 h-100">
+                    <h2 class="fs-5 fw-bold m-2">Up to 35% off | Medicines</h2>
+                    <img src="https://images-eu.ssl-images-amazon.com/images/G/31/Pharmacy/Gateway26/BTF/AllC_Mar29_1x_PCCC._SY304_CB784985610_.jpg"
+                        alt="">
+                    <a href="" class="card-para m-2 text-decoration-none mt-auto fw-semibold">Visit the store</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="m-4 mb-2 bg-white p-3 position-relative">
+        <h5 class="fw-bold mb-0">Related to items you've viewed <span><a href="#"
+                    class="text-decoration-none card-para ps-4">See more</a></span></h5>
+        <button
+            class="btn bg-white shadow position-absolute top-50 start-0 translate-middle-y z-3 rounded-2 pt-5 pb-5 ms-3 fw-bold">
+            < </button>
+                <button
+                    class="btn bg-white shadow position-absolute top-50 end-0 translate-middle-y z-3 rounded-2 pt-5 pb-5 me-3 fw-bold">></button>
+
+
+                <div class="d-flex overflow-auto gap-3 pb-2">
+
+                    <div class="card border-0 flex-shrink-0 m-3">
+                        <img src="https://m.media-amazon.com/images/I/714TQB8WodL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/71Zmqrerm3L._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/81XarP1so5L._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/81HvpC0gQJL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/51Pu2MZJqtL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/81m1T9iK8UL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/719YRvusO+L._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/71AAdfquyjL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/81DudrPae7L._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/715Ewqa3iAL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/71TUJ6jHj4L._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/71obn5sciuL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/71le50MMHVL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/61KfazWpU9L._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/81E+SNvfo9L._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/71Fcj6l8tzL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/71YetfnNqCL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/71h6x7Vy9-L._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/719+PU29HzL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/819GuMP+daL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/71TmmAr2fUL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/51hvGKaTtwL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+
+                </div>
+    </div>
+
+    <div class="m-4 mb-2 bg-white p-3 position-relative">
+        <h5 class="fw-bold mb-0">More items to consider<span><a href="#" class="text-decoration-none card-para ps-4">See
+                    more</a></span></h5>
+        <button
+            class="btn bg-white shadow position-absolute top-50 start-0 translate-middle-y z-3 rounded-2 pt-5 pb-5 ms-3 fw-bold">
+            < </button>
+                <button
+                    class="btn bg-white shadow position-absolute top-50 end-0 translate-middle-y z-3 rounded-2 pt-5 pb-5 me-3 fw-bold">></button>
+
+
+                <div class="d-flex overflow-auto gap-3 pb-2">
+
+                    <div class="card border-0 flex-shrink-0 m-3">
+                        <img src="https://m.media-amazon.com/images/I/71I53evweVL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/71mX4WATh-L._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/71l2sZoikXL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/81otXBoExEL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/61Oaw-eSUBL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/71DCFWHFolL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/71T-yPIj-sL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/71rjJMwzQaL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/61akGUjKw8L._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/51suEsggRLL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/81T1HMOZ0mL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/41KIAExIjWL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/71X5DF+c+gL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/810v-fGAGLL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/610hD2c5L0L._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/71t36fW+BUL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/51I5HRpz0xL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/51thdfC61AL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/81IQzobx04L._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/51APabluIkL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/71Xvagl5gsL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/81T5M4M2SFL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/516d496iF2L._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/61IhrjrcrLL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/41zidgiJTLL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                </div>
+    </div>
+
+    <div class="m-4">
+        <div class="row">
+            <div class="col-6 col-sm-6 col-lg-3 mt-3">
+                <div class="card rounded-0 border-0 p-3 h-100">
+                    <h2 class="fs-5 fw-bold m-2">Best Sellers in Home & Kitchen</h2>
+                    <div class="d-flex justify-content-around">
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/61fn1xtHO4L._AC_SY170_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px; object-fit:cover;">
+                        </div>
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/71775fRr+gL._AC_SY170_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px; object-fit:cover;">
+
+                        </div>
+                    </div>
+                    <div class="d-flex justify-content-around">
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/61zItJu4XIL._AC_SY170_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px; object-fit:cover;">
+                        </div>
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/71rH4vEE4nL._AC_SY170_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px; object-fit:cover;">
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-sm-6 col-lg-3 mt-3">
+                <div class="card rounded-0 border-0 p-3 h-100">
+                    <h2 class="fs-5 fw-bold m-2">Starting ₹299 | Upgrade your kitchen today</h2>
+                    <div class="d-flex justify-content-around">
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/71V8nV29VkL._AC_SY170_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px;">
+                        </div>
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/51OW6G41BZL._AC_SY170_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px;">
+
+                        </div>
+                    </div>
+                    <div class="d-flex justify-content-around">
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/51N7+dLN71L._AC_SY170_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px;">
+                        </div>
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/71JZE+u+mWL._AC_SY170_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px;">
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-sm-6 col-lg-3 mt-3">
+                <div class="card rounded-0 border-0 p-3 h-100">
+                    <h2 class="fs-5 fw-bold m-2">Min. 30% off | Upgrade your home with products from S…</h2>
+                    <div class="d-flex justify-content-around">
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/61Htvjwgx+L._AC_SY170_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px; object-fit:cover;">
+                        </div>
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/91ZWlX0LyJL._AC_SY170_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px; object-fit:cover;">
+
+                        </div>
+                    </div>
+                    <div class="d-flex justify-content-around">
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/61wodN1jGHL._AC_SY170_.jpg"
+                                class="card-img-top rounded-0 " alt="..." style="height:110px;">
+                        </div>
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/91G4iGErgxL._AC_SY170_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px;">
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-sm-6 col-lg-3 mt-3">
+                <div class="card rounded-0 border-0 p-3 h-100">
+                    <h2 class="fs-5 fw-bold m-2">Starting ₹159 | Curated gifting jewelry from emerging brands</h2>
+                    <div class="d-flex justify-content-around">
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/51wvp1e1e6L._AC_SY170_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px; object-fit:cover;">
+                        </div>
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/516ac1Ee0DL._AC_SY170_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px; object-fit:cover;">
+
+                        </div>
+                    </div>
+                    <div class="d-flex justify-content-around">
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/41hIWwJ4AxL._AC_SY170_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px; object-fit:cover;">
+                        </div>
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/61ISOFmCUAL._AC_SY170_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px; object-fit:cover;">
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="m-4 mb-2 bg-white p-3 position-relative">
+        <h5 class="fw-bold mb-0">Up to 40% off | Headphones and earbuds<span><a href="#"
+                    class="text-decoration-none card-para ps-4">See more</a></span></h5>
+        <button
+            class="btn bg-white shadow position-absolute top-50 start-0 translate-middle-y z-3 rounded-2 pt-5 pb-5 ms-3 fw-bold">
+            < </button>
+                <button
+                    class="btn bg-white shadow position-absolute top-50 end-0 translate-middle-y z-3 rounded-2 pt-5 pb-5 me-3 fw-bold">></button>
+
+
+                <div class="d-flex overflow-auto gap-3 pb-2">
+
+                    <div class="card border-0 flex-shrink-0 m-3">
+                        <img src="https://m.media-amazon.com/images/I/71S53FDWu6L._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/71DpeqrCG+L._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/61b2pq0bSJL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/61WQlEakcNL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/51qpokZ6oOL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/61VCr9XE42L._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/51I80en3n0L._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/61un9KXal3L._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/71dvx4mYKML._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/71idtsiVnnL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/41JACWT-wWL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/610DB8Cwm7L._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/51qaEL4wARL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/61St1ikPg7L._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/51QqU3QsRKL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/617Y+uYF9yL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/61WifPClggL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/616YtzZsgwL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/61ddahpESML._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/61C66qTqnwL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+
+                </div>
+    </div>
+
+    <div class="m-4 mb-2 bg-white p-3 position-relative">
+        <h5 class="fw-bold mb-0">Starting ₹70,348 | Engineered for the road<span><a href="#"
+                    class="text-decoration-none card-para ps-4">See more</a></span></h5>
+        <button
+            class="btn bg-white shadow position-absolute top-50 start-0 translate-middle-y z-3 rounded-2 pt-5 pb-5 ms-3 fw-bold">
+            < </button>
+                <button
+                    class="btn bg-white shadow position-absolute top-50 end-0 translate-middle-y z-3 rounded-2 pt-5 pb-5 me-3 fw-bold">></button>
+
+
+                <div class="d-flex overflow-auto gap-3 pb-2">
+
+                    <div class="card border-0 flex-shrink-0 m-3">
+                        <img src="https://m.media-amazon.com/images/I/619zWdlNnbL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/71vWd+zpefL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/71GvHvqqFKL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/71fvH2BN9-L._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/71eCO4ULXfL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/71n2GOWccWL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/71+CsirvJ2L._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/81Bdg2E1LFL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/61163L3zeYL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/61ZCrveY5aL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/71RCJ8dgB-L._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/51UAsPAhpFL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/51eCFfeV9IL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/71nDkywMc2L._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/512JQ+6XadL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/61Es39rjuvL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/71SjrFEKwRL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+
+                </div>
+    </div>
+
+    <div class="m-4">
+        <div class="row">
+            <div class="col-12 col-sm-6 col-lg-3 mt-3">
+                <div class="card rounded-0 border-0 p-3 d-flex flex-column h-100">
+                    <h2 class="fs-5 fw-bold m-2">Min.35% off | Best selling products from Small Busines…</h2>
+                    <div class="d-flex justify-content-around">
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/81J3h7eLGbL._AC_SY170_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px; object-fit:cover;">
+                        </div>
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/61Kg4yEkqEL._AC_SY170_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px; object-fit:cover;">
+
+                        </div>
+                    </div>
+                    <div class="d-flex justify-content-around">
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/71vxa1f3UAL._AC_SY170_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px; object-fit:cover;">
+                        </div>
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/51jWV1JqpiL._AC_SY170_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px; object-fit:cover;">
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3 mt-3">
+                <div class="card rounded-0 border-0 p-3 d-flex flex-column h-100">
+                    <h2 class="fs-5 fw-bold m-2">Customers’ Most-Loved Fashion for you</h2>
+                    <div class="d-flex justify-content-around">
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/51ACRzCql+L._AC_SY145_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px;">
+                        </div>
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/51U8BM3JwBL._AC_SY145_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px;">
+
+                        </div>
+                    </div>
+                    <div class="d-flex justify-content-around">
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/41ZJy5NM-lL._AC_SY145_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px;">
+                        </div>
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/51VHr8wDAbL._AC_SY145_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px;">
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3 mt-3">
+                <div class="card rounded-0 border-0 p-3 d-flex flex-column h-100">
+                    <h2 class="fs-5 fw-bold m-2">Min. 30% off | Top deals from Small Businesses</h2>
+                    <div class="d-flex justify-content-around">
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/41I22kOvQ5L._AC_SY170_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px; object-fit:cover;">
+                        </div>
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/61lU1X0vnxL._AC_SY170_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px; object-fit:cover;">
+
+                        </div>
+                    </div>
+                    <div class="d-flex justify-content-around">
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/A1EBNb8C9HL._AC_SY170_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px; object-fit:cover;">
+                        </div>
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/61JzBcz23eL._AC_SY170_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px; object-fit:cover;">
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3 mt-3">
+                <div class="card rounded-0 border-0 p-3 d-flex flex-column h-100">
+                    <h2 class="fs-5 fw-bold m-2">Up to 40% off | Inverter batteries from stores near you</h2>
+                    <div class="d-flex justify-content-around">
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/61B1q7lyTsL._AC_SY170_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px; object-fit:cover;">
+                        </div>
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/51GhulfnZGL._AC_SY170_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px; object-fit:cover;">
+
+                        </div>
+                    </div>
+                    <div class="d-flex justify-content-around">
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/61fLlal3FxL._AC_SY170_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px; object-fit:cover;">
+                        </div>
+                        <div class="m-2">
+                            <img src="https://m.media-amazon.com/images/I/61h-W+tKvDL._AC_SY170_.jpg"
+                                class="card-img-top rounded-0" alt="..." style="height:110px; object-fit:cover;">
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+
+    <div class="m-4 mb-2 bg-white p-3 position-relative">
+        <h5 class="fw-bold mb-0">Up to 60% off | Cookware, kitchen tool & more | Amazon Launchpad<span><a href="#"
+                    class="text-decoration-none card-para ps-4">See more</a></span></h5>
+        <button
+            class="btn bg-white shadow position-absolute top-50 start-0 translate-middle-y z-3 rounded-2 pt-5 pb-5 ms-3 fw-bold">
+            < </button>
+                <button
+                    class="btn bg-white shadow position-absolute top-50 end-0 translate-middle-y z-3 rounded-2 pt-5 pb-5 me-3 fw-bold">></button>
+
+
+                <div class="d-flex overflow-auto gap-3 pb-2">
+
+                    <div class="card border-0 flex-shrink-0 m-3">
+                        <img src="https://m.media-amazon.com/images/I/51WLLO95EmL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/619sSmzbUjL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/71wGvVv88uL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/513QTB9p4hL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/61-l-DKrlsL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/71aHbP5M2HL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/51WmCssta3L._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/41ggFXk-slL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/512wpyNp2qL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/61tNRcQI9SL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/51BERzTThLL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/615-8A+JnRL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/61cz5DcxmxL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/81A+DM0nS-L._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/51sTasV5+cL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/513bEiC74lL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/61VtxIS36CL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                    <div class="card border-0 flex-shrink-0 m-4">
+                        <img src="https://m.media-amazon.com/images/I/51WkwwaN8TL._AC_SY200_.jpg" class="card-img-top">
+                    </div>
+                </div>
+    </div>
+
+
+    <!-- <div class="carousel-item active">
+        <div class="row">
+            <div class="col">
+                <img src="..." class="img-fluid">
+                <a href="">Skechers Mens Edgeride Sneaker <br>₹5,236.00</a>
+                <p>Get it by Tuesday, April 7<br>FREE Delivery by Amazon</p>
+            </div>
+
+            <div class="col">
+                <img src="..." class="img-fluid">
+                <a href="">2<br>₹5,236.00</a>
+                <p>Get it by Tuesday, April 7<br>FREE Delivery by Amazon</p>
+            </div>
+
+            <div class="col">
+                <img src="..." class="img-fluid">
+                <a href="">3<br>₹5,236.00</a>
+                <p>Get it by Tuesday, April 7<br>FREE Delivery by Amazon</p>
+            </div>
+
+            <div class="col">
+                <img src="..." class="img-fluid">
+                <a href="">4<br>₹5,236.00</a>
+                <p>Get it by Tuesday, April 7<br>FREE Delivery by Amazon</p>
+            </div>
+
+            <div class="col">
+                <img src="..." class="img-fluid">
+                <a href="">5<br>₹5,236.00</a>
+                <p>Get it by Tuesday, April 7<br>FREE Delivery by Amazon</p>
+            </div>
+
+            <div class="col">
+                <img src="..." class="img-fluid">
+                <a href="">6<br>₹5,236.00</a>
+                <p>Get it by Tuesday, April 7<br>FREE Delivery by Amazon</p>
+            </div>
+        </div>
+    </div> -->
+
+
+    <div class="bg-white pt-4 pb-4 d-none d-md-block">
+        <div class="border border-secondary-subtle m-auto d-flex flex-column align-items-center pt-4 pb-4">
+            <h5 class="fw-bold">See personalized recommendations</h5>
+            <div class="m-2"><button class="bg-warning rounded-pill ps-5 pe-5 pt-1 pb-1 border-0">Sign in</button></div>
+            <p class="card-para">New customer? <a href="" class="card-para">Start here</a></p>
+        </div>
+    </div>
+
+
+    <footer>
+        <div style="background-color: #37475a;" class="text-center pt-2 pb-2">
+            <a href="#navbar" class="footer-para text-decoration-none text-white fw-semibold d-none d-md-block">Back to
+                Top</a>
+            <a href="#navbar" class="footer-para text-decoration-none text-white fw-semibold d-block d-md-none"><i
+                    class="fa-solid fa-caret-up"></i> <br>TOP OF PAGE</a>
+        </div>
+        <div class="d-block d-md-none">
+            <div style="background-color: #232f3e;" class="d-flex justify-content-evenly pt-5 pb-5 ">
+                <div class="d-flex flex-column">
+                    <a href="" class="text-decoration-none text-white m-2">Your Amazon.in</a>
+                    <a href="" class="text-decoration-none text-white m-2">Amazon Pay</a>
+                    <a href="" class="text-decoration-none text-white m-2">Amazon Live</a>
+                    <a href="" class="text-decoration-none text-white m-2">Your Account</a>
+                    <a href="" class="text-decoration-none text-white m-2">Your Returns</a>
+                    <a href="" class="text-decoration-none text-white m-2">Sell</a>
+                </div>
+                <div class="d-flex flex-column">
+                    <a href="" class="text-decoration-none text-white m-2">Your Orders</a>
+                    <a href="" class="text-decoration-none text-white m-2">Amazon App Download</a>
+                    <a href="" class="text-decoration-none text-white m-2">Your Lists</a>
+                    <a href="" class="text-decoration-none text-white m-2">Your Recently Viewed <br>Items</a>
+                    <a href="" class="text-decoration-none text-white m-2">Recalls and Product <br>Safety Alerts</a>
+                    <a href="" class="text-decoration-none text-white m-2">Customer Service</a>
+                </div>
+            </div>
+        </div>
+        <div class="d-none d-md-block">
+            <div style="background-color: #232f3e;" class="d-flex justify-content-evenly pt-5 pb-5 ">
+                <div class="d-flex flex-column">
+                    <h6 class="text-white fw-bold">Get to Know Us</h6>
+                    <a href="" class="text-white-50 text-decoration-none">About Amazon</a>
+                    <a href="" class="text-white-50 text-decoration-none">Careers</a>
+                    <a href="" class="text-white-50 text-decoration-none">Press Releases</a>
+                    <a href="" class="text-white-50 text-decoration-none">Amazon Science</a>
+                </div>
+                <div class="d-flex flex-column">
+                    <h6 class="text-white fw-bold">Connect with Us</h6>
+                    <a href="" class="text-white-50 text-decoration-none">Facebook</a>
+                    <a href="" class="text-white-50 text-decoration-none">Twitter</a>
+                    <a href="" class="text-white-50 text-decoration-none">Instagram</a>
+                </div>
+                <div class="d-flex flex-column">
+                    <h6 class="text-white fw-bold">Make Money with Us</h6>
+                    <a href="" class="text-white-50 text-decoration-none">Sell on Amazon</a>
+                    <a href="" class="text-white-50 text-decoration-none">Sell under Amazon Accelerator</a>
+                    <a href="" class="text-white-50 text-decoration-none">Protect and Build Your Brand</a>
+                    <a href="" class="text-white-50 text-decoration-none">Amazon Global Selling</a>
+                    <a href="" class="text-white-50 text-decoration-none">Supply to Amazon</a>
+                    <a href="" class="text-white-50 text-decoration-none">Become an Affiliate</a>
+                    <a href="" class="text-white-50 text-decoration-none">Fulfilment by Amazon</a>
+                    <a href="" class="text-white-50 text-decoration-none">Advertise Your Products</a>
+                    <a href="" class="text-white-50 text-decoration-none">Amazon Pay on Merchants</a>
+                </div>
+                <div class="d-flex flex-column">
+                    <h6 class="text-white fw-bold">Let Us Help You</h6>
+                    <a href="" class="text-white-50 text-decoration-none">Your Account</a>
+                    <a href="" class="text-white-50 text-decoration-none">Returns Centre</a>
+                    <a href="" class="text-white-50 text-decoration-none">Recalls and Product Safety Alerts</a>
+                    <a href="" class="text-white-50 text-decoration-none">100% Purchase Protection</a>
+                    <a href="" class="text-white-50 text-decoration-none">Amazon App download</a>
+                    <a href="" class="text-white-50 text-decoration-none">Help</a>
+                </div>
+            </div>
+        </div>
+        <div class="d-none d-md-block">
+            <div style="background-color: #232f3e;"
+                class="d-flex justify-content-center border-top border-secondary-subtle p-4">
+                <a href=""><img src="https://www.pngall.com/wp-content/uploads/15/Amazon-Logo-White-Transparent.png"
+                        width="100px" alt="" class="pt-1 me-5"></a>
+                <div class="ms-5">
+                    <select name="" id=""
+                        class="bg-transparent border border-secondary-subtle rounded-2 card-para text-light p-2">
+                        <option value="">🌐 English</option>
+                        <option value="" class="text-dark">English - EN</option>
+                        <option value="" class="text-dark">हिन्दी - HI</option>
+                        <option value="" class="text-dark">தமிழ் - TA</option>
+                        <option value="" class="text-dark">తెలుగు - TE</option>
+                        <option value="" class="text-dark">ಕನ್ನಡ - KN</option>
+                        <option value="" class="text-dark">മലയാളം - ML</option>
+                        <option value="" class="text-dark">বাংলা - BN</option>
+                        <option value="" class="text-dark">मराठी - MR</option>
+                    </select>
+                    <button
+                        class="bg-transparent border border-secondary-subtle rounded-2 card-para text-light p-2 ps-4 pe-4">India</button>
+                </div>
+            </div>
+        </div>
+        <div class="d-none d-md-block">
+            <div style="background-color: #131a22;" class="d-flex justify-content-evenly p-4">
+                <div class="d-flex flex-column">
+                    <div>
+                        <a href="" class="text-decoration-none">
+                            <h6 class="text-white fw-bold card-para">AbeBooks</h6>
+                            <p class="text-white-50 card-para">Books, art <br>& collectibles
+                            </p>
+                        </a>
+                    </div>
+                    <div>
+                        <a href="" class="text-decoration-none">
+                            <h6 class="text-white fw-bold card-para">Shopbop</h6>
+                            <p class="text-white-50 card-para">Designer <br>Fashion brands</p>
+                        </a>
+                    </div>
+                </div>
+                <div class="d-flex flex-column">
+                    <div>
+                        <a href="" class="text-decoration-none">
+                            <h6 class="text-white fw-bold card-para">Amazon Web Services</h6>
+                            <p class="text-white-50 card-para">Scalable Cloud <br>& Computing Services
+                            </p>
+                        </a>
+                    </div>
+                    <div>
+                        <a href="" class="text-decoration-none">
+                            <h6 class="text-white fw-bold card-para">Amazon Business</h6>
+                            <p class="text-white-50 card-para">Everything for <br>our Business</p>
+                        </a>
+                    </div>
+                </div>
+                <div class="d-flex flex-column">
+                    <div>
+                        <a href="" class="text-decoration-none">
+                            <h6 class="text-white fw-bold card-para">Audible</h6>
+                            <p class="text-white-50 card-para">Download <br>& collecAudio bookstibles
+                            </p>
+                        </a>
+                    </div>
+                    <div>
+                        <a href="" class="text-decoration-none">
+                            <h6 class="text-white fw-bold card-para">Amazon Prime Music</h6>
+                            <p class="text-white-50 card-para">100 million songs, ad-free <br>Over 15 million podcast
+                                episodes</p>
+                        </a>
+                    </div>
+                </div>
+                <div class="d-flex flex-column">
+                    <div>
+                        <a href="" class="text-decoration-none">
+                            <h6 class="text-white fw-bold card-para">IMDb</h6>
+                            <p class="text-white-50 card-para">Movies, TV <br>& & Celebrities
+                            </p>
+                        </a>
+                    </div>
+                </div>
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+        </div>
+        <div style="background-color: #131a22;" class="text-center pb-4">
+            <p class="text-white pt-4">Already a customer? <a href="" class="text-decoration-none text-white">Sign
+                    In</a></p>
+            <a href="" class="text-white card-para text-decoration-none m-2">Conditions of Use & Sale</a>
+            <a href="" class="text-white card-para text-decoration-none m-2">Privacy Note</a>
+            <a href="" class="text-white card-para text-decoration-none m-2">Interest-Based Ads</a>
+            <p class="text-white card-para mb-0">© 1996-2026, Amazon.com, Inc. or its affiliates</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
