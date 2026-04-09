@@ -26,7 +26,7 @@
         }
 
 
-        .navbar a {
+        .navbar .nav-link {
             color: white !important;
         }
 
@@ -68,41 +68,27 @@
 </head>
 
 <body class="bg-secondary-subtle">
-    <!-- xs to small-->
     <nav class="navbar sticky-top d-block d-sm-none" style="background-color:#232f3e;" id="navbar">
         <div class="container-fluid m-0 p-0 d-flex align-items-center justify-content-between">
-
-            <!-- LEFT SIDE -->
             <div class="d-flex align-items-center">
-
-                <!-- TOGGLER -->
                 <button class="navbar-toggler me-2 p-1 navbar-dark" type="button" data-bs-toggle="offcanvas"
                     data-bs-target="#offcanvasNavbar">
                     <span class="navbar-toggler-icon"></span>
                 </button>
-
-                <!-- BRAND -->
                 <a class="navbar-brand m-0 d-flex align-items-center" href="#">
                     <img src="https://www.pngall.com/wp-content/uploads/15/Amazon-Logo-White-Transparent.png"
                         height="30px">
                     <span class="ms-1" style="font-size:small;">.in</span>
                 </a>
-
             </div>
-
-            <!-- RIGHT SIDE -->
             <div class="d-flex align-items-center text-white">
-
                 <span class="me-2">Sign in &gt;</span>
                 <i class="fa-solid fa-user me-3"></i>
                 <i class="fa-solid fa-cart-shopping"></i>
-
             </div>
-
         </div>
         <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar">
 
-            <!-- HEADER -->
             <div class="offcanvas-header border-bottom d-flex align-items-center justify-content-between">
                 <a href="#" style="color:black !important;" data-bs-dismiss="offcanvas"
                     class="text-decoration-none fw-bold">
@@ -111,41 +97,32 @@
                         <i class="fa-solid fa-house"></i>
             </div>
 
-            <!-- BODY -->
             <div class="offcanvas-body p-0">
-
-                <!-- TRENDING -->
                 <div class="p-3 border-bottom">
                     <h6 class="fw-bold">Trending</h6>
-                    <p class="mb-3">Bestsellers</p>
-                    <p class="mb-3">New Releases</p>
-                    <p class="mb-0">Movers and Shakers</p>
+                    <a href="./index.html" class="d-block py-2 text-decoration-none text-dark">Bestsellers</a>
+                    <a href="./index.html" class="d-block py-2 text-decoration-none text-dark">New Releases</a>
+                    <a href="./index.html" class="d-block py-2 text-decoration-none text-dark">Movers and Shakers</a>
                 </div>
-
-                <!-- TOP CATEGORIES -->
                 <div class="p-3 border-bottom">
                     <h6 class="fw-bold">Top Categories for You</h6>
-                    <p class="mb-3">Mobiles</p>
-                    <p class="mb-3">Computers</p>
-                    <p class="mb-3">Books</p>
-                    <p class="mb-0">Amazon Fashion</p>
+                    <a href="./index.html" class="d-block py-2 text-decoration-none text-dark">Mobiles</a>
+                    <a href="./index.html" class="d-block py-2 text-decoration-none text-dark">Computers</a>
+                    <a href="./index.html" class="d-block py-2 text-decoration-none text-dark">Books</a>
+                    <a href="./index.html" class="d-block py-2 text-decoration-none text-dark">Amazon Fashion</a>
                 </div>
-
-                <!-- MORE OPTIONS -->
                 <div class="p-3 border-bottom">
                     <h6 class="fw-bold">Programs & Features</h6>
-                    <p class="mb-3">Today's Deals</p>
-                    <p class="mb-3">Customer Service</p>
-                    <p class="mb-3">Prime</p>
-                    <p class="mb-0">Amazon Pay</p>
+                    <a href="./index.html" class="d-block py-2 text-decoration-none text-dark">Today's Deals</a>
+                    <a href="./index.html" class="d-block py-2 text-decoration-none text-dark">Customer Service</a>
+                    <a href="./index.html" class="d-block py-2 text-decoration-none text-dark">Prime</a>
+                    <a href="./index.html" class="d-block py-2 text-decoration-none text-dark">Amazon Pay</a>
                 </div>
-
-                <!-- HELP -->
                 <div class="p-3">
                     <h6 class="fw-bold">Help & Settings</h6>
-                    <p class="mb-3">Your Account</p>
-                    <p class="mb-3">Sign In</p>
-                    <p class="mb-0">Help</p>
+                    <a href="./index.html" class="d-block py-2 text-decoration-none text-dark">Your Account</a>
+                    <a href="./index.html" class="d-block py-2 text-decoration-none text-dark">Sign In</a>
+                    <a href="./index.html" class="d-block py-2 text-decoration-none text-dark">Help</a>
                 </div>
 
             </div>
@@ -181,13 +158,9 @@
                     style="color: rgb(239, 237, 245);"></i> Delivering to Hyderabad 500001-update location.</p>
         </div>
     </nav>
-    <!-- small to large-->
     <nav class="navbar sticky-top navbar-expand-md  navbar-dark bg-dark p-0 m-0 d-none d-sm-block ms-0" id="navbar">
         <div class="container-fluid m-0 ms-0 p-1 d-flex">
-
-
             <a class="navbar-brand nav-icon m-2 p-01" href="#">
-
                 <img class="" src="https://www.pngall.com/wp-content/uploads/15/Amazon-Logo-White-Transparent.png"
                     height="30px" class="pt-1"><span style="font-size:small;">.in</span>
             </a>
@@ -196,7 +169,6 @@
                 <p class="nav-delivery m-0"><span><i class="fa-solid fa-location-dot"
                             style="color: rgb(248, 248, 248);"></i></span>Update Location</p>
             </a>
-            <!-- Dropdown -->
             <div class="input-group">
                 <select class="form-select s-d" style="max-width:70px;">
                     <option selected>All</option>
@@ -204,11 +176,7 @@
                     <option>Books</option>
                     <option>Clothing</option>
                 </select>
-
-                <!-- Search Input -->
                 <input type="text" class="form-control flex-grow-1" placeholder="Search Amazon" style="max-width:65%;">
-
-                <!-- Search Button -->
                 <button style="background-color:#febd69; border:none; padding:8px 12px; border-radius:0 10px 10px 0;">
                     <i class="fa-solid fa-magnifying-glass" style="color:black;"></i>
                 </button>
@@ -216,31 +184,24 @@
                     <button class="btn btn-dark dropdown-toggle" type="button" data-bs-toggle="dropdown">
                         <img src="https://flagcdn.com/w20/in.png" width="18" class="me-1"> EN
                     </button>
-
                     <ul class="dropdown-menu p-0 ms-0">
-
                         <li class="form-check ms-3">
                             <input class="form-check-input" type="radio" name="lang" id="en" value="English" checked>
                             <label class="form-check-label" for="en">English</label>
                         </li>
-
                         <li class="form-check ">
                             <input class="form-check-input" type="radio" name="lang" id="hi" value="Hindi">
                             <label class="form-check-label" for="hi">हिन्दी (Hindi)</label>
                         </li>
-
                         <li class="form-check ">
                             <input class="form-check-input" type="radio" name="lang" id="te" value="Telugu">
                             <label class="form-check-label" for="te">తెలుగు (Telugu)</label>
                         </li>
-
                         <li class="form-check ">
                             <input class="form-check-input" type="radio" name="lang" id="ta" value="Tamil">
                             <label class="form-check-label" for="ta">தமிழ் (Tamil)</label>
                         </li>
-
                     </ul>
-
                 </div>
 
                 <div class="dropdown ms-3">
@@ -276,21 +237,14 @@
     </nav>
     <nav class="navbar  navbar-dark w-100 d-none d-sm-block" style="background-color:#232f3e;" id="navbar">
         <div class="container-fluid w-100 p-0 m-0  d-flex justify-content-between">
-
-            <!-- LEFT SIDE GROUP -->
             <div class="d-flex justify-content-evenly">
-
-                <!-- Toggler -->
                 <button class="navbar-toggler me-2" type="button" data-bs-toggle="offcanvas"
                     data-bs-target="#offcanvasDarkNavbar">
                     <span class="navbar-toggler-icon"></span>
                 </button>
-
-                <!-- Brand -->
                 <a class="navbar-brand ms-2 mb-0" href="#">
                     All
                 </a>
-
                 <ul class="navbar-nav d-flex flex-row justify-content-between ">
                     <li class="nav-item text-white ps-3 ms-3">
                         <a class="nav-link" href="#">Fresh</a>
@@ -328,62 +282,45 @@
                     <li class="nav-item d-none d-lg-block d-xl-bloc">
                         <a class="nav-link text-white ps-3 ms-2" href="#">Bestsellers</a>
                     </li>
-
                 </ul>
-
             </div>
-
             <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasDarkNavbar">
-
-                <!-- HEADER -->
                 <div class="offcanvas-header border-bottom d-flex align-items-center justify-content-between">
                     <a href="#" style="color:black !important;" data-bs-dismiss="offcanvas"
                         class="text-decoration-none fw-bold">
                         < Back </a>
-                            <h5 class="offcanvas-title fw-bold m-0">Amazon Home</h5>
+                            <a class="offcanvas-title fw-bold m-0 text-decoration-none text-dark">Amazon Home</a>
                             <i class="fa-solid fa-house"></i>
                 </div>
-
-                <!-- BODY -->
                 <div class="offcanvas-body p-0">
-
-                    <!-- TRENDING -->
                     <div class="p-3 border-bottom">
                         <h6 class="fw-bold">Trending</h6>
-                        <p class="mb-3">Bestsellers</p>
-                        <p class="mb-3">New Releases</p>
-                        <p class="mb-0">Movers and Shakers</p>
+                        <a href="./index.html" class="d-block py-2 text-decoration-none text-dark">Bestsellers</a>
+                        <a href="./index.html" class="d-block py-2 text-decoration-none text-dark">New Releases</a>
+                        <a href="./index.html" class="d-block py-2 text-decoration-none text-dark">Movers and Shakers</a>
                     </div>
-
-                    <!-- TOP CATEGORIES -->
                     <div class="p-3 border-bottom">
                         <h6 class="fw-bold">Top Categories for You</h6>
-                        <p class="mb-3">Mobiles</p>
-                        <p class="mb-3">Computers</p>
-                        <p class="mb-3">Books</p>
-                        <p class="mb-0">Amazon Fashion</p>
+                        <a href="./index.html" class="d-block py-2 text-decoration-none text-dark">Mobiles</a>
+                        <a href="./index.html" class="d-block py-2 text-decoration-none text-dark">Computers</a>
+                        <a href="./index.html" class="d-block py-2 text-decoration-none text-dark">Books</a>
+                        <a href="./index.html" class="d-block py-2 text-decoration-none text-dark">Amazon Fashion</a>
                     </div>
-
-                    <!-- MORE OPTIONS -->
                     <div class="p-3 border-bottom">
                         <h6 class="fw-bold">Programs & Features</h6>
-                        <p class="mb-3">Today's Deals</p>
-                        <p class="mb-3">Customer Service</p>
-                        <p class="mb-3">Prime</p>
-                        <p class="mb-0">Amazon Pay</p>
+                        <a href="./index.html" class="d-block py-2 text-decoration-none text-dark">Today's Deals</a>
+                        <a href="./index.html" class="d-block py-2 text-decoration-none text-dark">Customer Service</a>
+                        <a href="./index.html" class="d-block py-2 text-decoration-none text-dark">Prime</a>
+                        <a href="./index.html" class="d-block py-2 text-decoration-none text-dark">Amazon Pay</a>
                     </div>
-
-                    <!-- HELP -->
                     <div class="p-3">
                         <h6 class="fw-bold">Help & Settings</h6>
-                        <p class="mb-3">Your Account</p>
-                        <p class="mb-3">Sign In</p>
-                        <p class="mb-0">Help</p>
+                        <a href="./index.html" class="d-block py-2 text-decoration-none text-dark">Your Account</a>
+                        <a href="./index.html" class="d-block py-2 text-decoration-none text-dark">Sign In</a>
+                        <a href="./index.html" class="d-block py-2 text-decoration-none text-dark">Help</a>
                     </div>
-
                 </div>
             </div>
-
         </div>
     </nav>
 
@@ -576,26 +513,26 @@
             </div>
             <div class="col-12 col-sm-6 col-lg-3 mt-3">
                 <div class="card rounded-0 border-0 p-3  h-100">
-                    <h2 class="fs-5 fw-bold m-2">Best Sellers in Home & Kitchen</h2>
+                    <h2 class="fs-5 fw-bold m-2">Up to 50% off | Baby care & toys | Amazon Brands</h2>
                     <div class="d-flex justify-content-around">
                         <div class="m-2">
-                            <img src="https://m.media-amazon.com/images/I/61fn1xtHO4L._AC_SY170_.jpg"
-                                class="card-img-top rounded-0" alt="..." style="height:110px; object-fit:cover;">
+                            <img src="https://images-eu.ssl-images-amazon.com/images/G/31/PB/GW/PC/PC_QC_372x232_Life-Style_2_1x._SY116_CB788857785_.jpg"
+                                class="card-img-top rounded-0 h-100" alt="..." style="height:110px; object-fit:cover;">
                         </div>
                         <div class="m-2">
-                            <img src="https://m.media-amazon.com/images/I/71775fRr+gL._AC_SY170_.jpg"
-                                class="card-img-top rounded-0" alt="..." style="height:100px; object-fit:cover;">
+                            <img src="https://images-eu.ssl-images-amazon.com/images/G/31/PB/GW/PC/PC_QC_372x232_Life-Style_1_1x._SY116_CB788857785_.jpg"
+                                class="card-img-top rounded-0 h-100" alt="..." style="height:100px; object-fit:cover;">
 
                         </div>
                     </div>
                     <div class="d-flex justify-content-around">
                         <div class="m-2">
-                            <img src="https://m.media-amazon.com/images/I/61zItJu4XIL._AC_SY170_.jpg"
-                                class="card-img-top rounded-0" alt="..." style="height:110px; object-fit:cover;">
+                            <img src="https://images-eu.ssl-images-amazon.com/images/G/31/PB/GW/PC/PC_QC_372x232_Life-Style_3_1x._SY116_CB788857785_.jpg"
+                                class="card-img-top rounded-0 h-100" alt="..." style="height:110px; object-fit:cover;">
                         </div>
                         <div class="m-2">
-                            <img src="https://m.media-amazon.com/images/I/71rH4vEE4nL._AC_SY170_.jpg"
-                                class="card-img-top rounded-0" alt="..." style="height:100px; object-fit:cover;">
+                            <img src="https://images-eu.ssl-images-amazon.com/images/G/31/PB/GW/PC/PC_QC_372x232_Life-Style_4_1x._SY116_CB788857785_.jpg"
+                                class="card-img-top rounded-0 h-100" alt="..." style="height:100px; object-fit:cover;">
                         </div>
 
                     </div>
@@ -1060,26 +997,26 @@
         <div class="row">
             <div class="col-12 col-sm-6 col-lg-3 mt-3">
                 <div class="card rounded-0 border-0 p-3 d-flex flex-column h-100">
-                    <h2 class="fs-5 fw-bold m-2">Min.35% off | Best selling products from Small Busines…</h2>
+                    <h2 class="fs-5 fw-bold m-2">Automotive essentials | Up to 60% off</h2>
                     <div class="d-flex justify-content-around">
                         <div class="m-2">
-                            <img src="https://m.media-amazon.com/images/I/81J3h7eLGbL._AC_SY170_.jpg"
-                                class="card-img-top rounded-0" alt="..." style="height:110px; object-fit:cover;">
+                            <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img17/Auto/2020/GW/PCQC/Glasscare1X._SY116_CB410830553_.jpg"
+                                class="card-img-top rounded-0 w-100" alt="..." style="height:110px; object-fit:cover;">
                         </div>
                         <div class="m-2">
-                            <img src="https://m.media-amazon.com/images/I/61Kg4yEkqEL._AC_SY170_.jpg"
-                                class="card-img-top rounded-0" alt="..." style="height:110px; object-fit:cover;">
+                            <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img17/Auto/2020/GW/PCQC/Rim_tyrecare1x._SY116_CB410830552_.jpg"
+                                class="card-img-top rounded-0 w-100" alt="..." style="height:110px; object-fit:cover;">
 
                         </div>
                     </div>
                     <div class="d-flex justify-content-around">
                         <div class="m-2">
-                            <img src="https://m.media-amazon.com/images/I/71vxa1f3UAL._AC_SY170_.jpg"
-                                class="card-img-top rounded-0" alt="..." style="height:110px; object-fit:cover;">
+                            <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img17/Auto/2020/GW/PCQC/Vega_helmet_186x116._SY116_CB405090404_.jpg"
+                                class="card-img-top rounded-0 w-100" alt="..." style="height:110px; object-fit:cover;">
                         </div>
                         <div class="m-2">
-                            <img src="https://m.media-amazon.com/images/I/51jWV1JqpiL._AC_SY170_.jpg"
-                                class="card-img-top rounded-0" alt="..." style="height:110px; object-fit:cover;">
+                            <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img17/Auto/2020/GW/PCQC/Vaccum1x._SY116_CB410830552_.jpg"
+                                class="card-img-top rounded-0 w-100" alt="..." style="height:110px; object-fit:cover;">
                         </div>
 
                     </div>
@@ -1244,48 +1181,6 @@
                 </div>
     </div>
 
-
-    <!-- <div class="carousel-item active">
-        <div class="row">
-            <div class="col">
-                <img src="..." class="img-fluid">
-                <a href="">Skechers Mens Edgeride Sneaker <br>₹5,236.00</a>
-                <p>Get it by Tuesday, April 7<br>FREE Delivery by Amazon</p>
-            </div>
-
-            <div class="col">
-                <img src="..." class="img-fluid">
-                <a href="">2<br>₹5,236.00</a>
-                <p>Get it by Tuesday, April 7<br>FREE Delivery by Amazon</p>
-            </div>
-
-            <div class="col">
-                <img src="..." class="img-fluid">
-                <a href="">3<br>₹5,236.00</a>
-                <p>Get it by Tuesday, April 7<br>FREE Delivery by Amazon</p>
-            </div>
-
-            <div class="col">
-                <img src="..." class="img-fluid">
-                <a href="">4<br>₹5,236.00</a>
-                <p>Get it by Tuesday, April 7<br>FREE Delivery by Amazon</p>
-            </div>
-
-            <div class="col">
-                <img src="..." class="img-fluid">
-                <a href="">5<br>₹5,236.00</a>
-                <p>Get it by Tuesday, April 7<br>FREE Delivery by Amazon</p>
-            </div>
-
-            <div class="col">
-                <img src="..." class="img-fluid">
-                <a href="">6<br>₹5,236.00</a>
-                <p>Get it by Tuesday, April 7<br>FREE Delivery by Amazon</p>
-            </div>
-        </div>
-    </div> -->
-
-
     <div class="bg-white pt-4 pb-4 d-none d-md-block">
         <div class="border border-secondary-subtle m-auto d-flex flex-column align-items-center pt-4 pb-4">
             <h5 class="fw-bold">See personalized recommendations</h5>
@@ -1302,27 +1197,6 @@
             <a href="#navbar" class="footer-para text-decoration-none text-white fw-semibold d-block d-md-none"><i
                     class="fa-solid fa-caret-up"></i> <br>TOP OF PAGE</a>
         </div>
-        <!-- <div class="d-block d-md-none">
-            <div style="background-color: #232f3e;" class="d-flex justify-content-evenly pt-5 pb-5 ">
-                <div class="d-flex flex-column">
-                    <a href="" class="text-decoration-none text-white m-2">Your Amazon.in</a>
-                    <a href="" class="text-decoration-none text-white m-2">Amazon Pay</a>
-                    <a href="" class="text-decoration-none text-white m-2">Amazon Live</a>
-                    <a href="" class="text-decoration-none text-white m-2">Your Account</a>
-                    <a href="" class="text-decoration-none text-white m-2">Your Returns</a>
-                    <a href="" class="text-decoration-none text-white m-2">Sell</a>
-                </div>
-                <div class="d-flex flex-column">
-                    <a href="" class="text-decoration-none text-white m-2">Your Orders</a>
-                    <a href="" class="text-decoration-none text-white m-2">Amazon App Download</a>
-                    <a href="" class="text-decoration-none text-white m-2">Your Lists</a>
-                    <a href="" class="text-decoration-none text-white m-2">Your Recently Viewed <br>Items</a>
-                    <a href="" class="text-decoration-none text-white m-2">Recalls and Product <br>Safety Alerts</a>
-                    <a href="" class="text-decoration-none text-white m-2">Customer Service</a>
-                </div>
-            </div>
-        </div> -->
-
         <div style="background-color: #232f3e;" class="py-5 px-5">
             <div class="row ms-md-5">
                 <div class="col-6 col-lg-3 pt-3">
@@ -1350,10 +1224,6 @@
                         <a href="" class="text-white-50 text-decoration-none">Protect and Build Your Brand</a>
                         <a href="" class="text-white-50 text-decoration-none">Amazon Global Selling</a>
                         <a href="" class="text-white-50 text-decoration-none">Supply to Amazon</a>
-                        <!-- <a href="" class="text-white-50 text-decoration-none">Become an Affiliate</a>
-                        <a href="" class="text-white-50 text-decoration-none">Fulfilment by Amazon</a>
-                        <a href="" class="text-white-50 text-decoration-none">Advertise Your Products</a>
-                        <a href="" class="text-white-50 text-decoration-none">Amazon Pay on Merchants</a> -->
                     </div>
                 </div>
                 <div class="col-6 col-lg-3 pt-3">
